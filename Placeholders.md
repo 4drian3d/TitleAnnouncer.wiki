@@ -1,4 +1,3 @@
-# Placeholders
 TitleAnnouncer provides you with placeholders that you can use in your announcements.
 
 ## Available to all (Console, Player and all)
