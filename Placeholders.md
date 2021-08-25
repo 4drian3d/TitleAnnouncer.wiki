@@ -1,5 +1,5 @@
 # Placeholders
-TitleAnnouncer offers you a few placeholders to use in your ads.
+TitleAnnouncer provides you with placeholders that you can use in your announcements.
 
 ## Available to all (Console, Player and all)
 These placeholders will be displayed regardless of who is running it, whether it is the console or a player.
