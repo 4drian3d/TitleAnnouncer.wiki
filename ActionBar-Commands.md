@@ -1,31 +1,21 @@
-## /announceactionbar
+### /announceactionbar `[ActionBar]` 
+Send an Actionbar to the entire server
 
-### Arguments: `[ActionBar]` 
+### /selfactionbar `[ActionBar]` 
+It will send an Actionbar to the player who executes the command
 
- `[ActionBar]`
+### /worldactionbar `[ActionBar]` 
+It will send an Actionbar to the players who are in the world of the player who executes the command
+
+### /sendactionbar `[Player] [ActionBar]` 
+Send an Actionbar to a specific player.
+
+## Arguments: 
+
+#### `[ActionBar]`
 The message that will appear on the ActionBar
 
-## /selfactionbar
-
-### Arguments: `[ActionBar]` 
-
- `[ActionBar]`
-The message that will appear on the ActionBar
-
-## /worldactionbar
-
-### Arguments: `[ActionBar]` 
-
- `[ActionBar]`
-The message that will appear on the ActionBar
-
-## /sendactionbar
-
-### Arguments: `[Player] [ActionBar]` 
-
- `[Player]`
+#### `[Player]`
 The player to which the announcement will be sent.
 
- `[ActionBar]`
-The message that will appear on the ActionBar
 
