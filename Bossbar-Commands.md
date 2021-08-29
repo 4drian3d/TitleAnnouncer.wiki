@@ -1,22 +1,19 @@
 ## Commands
-#### /announcebossbar `[Interval] [Color] [Type] [Bossbar]`
+#### /announcebossbar `[Time] [Color] [Type] [Bossbar]`
 
 
-#### /selfbossbar `[Interval] [Color] [Type] [Bossbar]`
+#### /selfbossbar `[Time] [Color] [Type] [Bossbar]`
 
-#### /worldbossbar `[Interval] [Color] [Type] [Bossbar]`
+#### /worldbossbar `[Time] [Color] [Type] [Bossbar]`
 
-#### /sendbossbar `[Player] [Interval] [Color] [Type] [Bossbar]`
+#### /sendbossbar `[Player] [Time] [Color] [Type] [Bossbar]`
 
 ### Arguments:  
 
-#### `[Interval]`
-The interval by how many percent per second the progress bar will be reduced.
+#### `[Time]`
+The time that the bossbar ad will be displayed
 
-If the value is 40, progress will be reduced by 40% per second.
-The interval should be in the range of 1 to 100.
-
-It is recommended to use values less than 25(25%) for the best experience.
+For example, if you set 20, the bossbar will be emptied until it is empty in 20 seconds.
 
 #### `[Color]`
 The BossBar color
