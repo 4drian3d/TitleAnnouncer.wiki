@@ -1,12 +1,15 @@
 ## Commands
 #### /announcebossbar `[Time] [Color] [Type] [Bossbar]`
-
+Send a Bossbar to the entire server
 
 #### /selfbossbar `[Time] [Color] [Type] [Bossbar]`
+It will send a Bossbar only to the player who executed the command.
 
 #### /worldbossbar `[Time] [Color] [Type] [Bossbar]`
+It will send a Bossbar to players who are in the same world as the player who used the command.
 
 #### /sendbossbar `[Player] [Time] [Color] [Type] [Bossbar]`
+It will send a Bossbar to a specific player
 
 ### Arguments:  
 
