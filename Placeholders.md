@@ -1,6 +1,12 @@
 TitleAnnouncer provides you with placeholders that you can use in your announcements.
 
-## Available to all (Console, Player and all)
+## PlaceholderAPI
+The plugin supports all the placeholders offered by [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders) 
+
+## Built in
+These placeholders are provided by TitleAnnouncer for you to use, they have better performance than PlaceholderAPI's when using direct APIs
+
+### Available to all (Console, Player and all)
 These placeholders will be displayed regardless of who is running it, whether it is the console or a player.
 
 #### Online Players `<online>` 
@@ -12,7 +18,7 @@ It will show you the number of ticks per second that the server has at the momen
 #### Milliseconds per tick `<mspt>` 
 It will show you the duration of each tick. It is a more accurate and secure measure to show the performance of your server.
 
-## Player placeholder
+### Player placeholder
 These placeholders will be displayed in case a player executes it. They will show data of the same player.
 
 #### Player Name `<name>` `<player>`
