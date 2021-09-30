@@ -45,7 +45,7 @@ These placeholders will be displayed in case a player executes it. They will sho
 
 They will take the value of the target player in case a "send" command is used.
 
-#### Player Name `<name>` `<player>`
+#### Player Name `<name>`
 It will display the player's name.
 
 #### Player Ping `<ping>`
@@ -65,5 +65,5 @@ Returns the server on which the player is connected.
 #### Player Version `<version>`
 It will tell you what version the player is logged in with, for example: `1.17.1`
 
-#### Player Mods <mods>
+#### Player Mods `<mods>`
 In case the player has logged in with Forge 1.7-1.12.2, the list of his mods will be returned
