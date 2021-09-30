@@ -1,3 +1,5 @@
+To use the commands in Velocity, simply add the prefix `v`. For example: `/vannouncebossbar`
+
 ## Commands
 #### /announcebossbar `[Time] [Color] [Type] [Bossbar]`
 Send a Bossbar to the entire server
@@ -6,10 +8,17 @@ Send a Bossbar to the entire server
 It will send a Bossbar only to the player who executed the command.
 
 #### /worldbossbar `[Time] [Color] [Type] [Bossbar]`
+**Only on Paper**
+
 It will send a Bossbar to players who are in the same world as the player who used the command.
 
 #### /sendbossbar `[Player] [Time] [Color] [Type] [Bossbar]`
 It will send a Bossbar to a specific player
+
+#### /serverbossbar `[Server] [Time] [Color] [Type] [Bossbar]`
+**Only on Velocity**
+
+It will send a bossbar to each player on the server you specify.
 
 ### Arguments:  
 
@@ -43,3 +52,8 @@ The message to send.
 Here you can define the superior Bossbar message.
 
 If your server is compatible with older client versions, I would not recommend you to put so many characters.
+
+#### `[Server]`
+The server to which the bossbar will be sent
+
+You must enter a valid server that will appear when autocompleting the command.
