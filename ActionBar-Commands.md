@@ -7,6 +7,8 @@ Send an Actionbar to the entire server
 It will send an Actionbar to the player who executes the command
 
 ### /worldactionbar `[ActionBar]` 
+**Only in Paper**
+
 It will send an Actionbar to the players who are in the world of the player who executes the command
 
 ### /sendactionbar `[Player] [ActionBar]` 
